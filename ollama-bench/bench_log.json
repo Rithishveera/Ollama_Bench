@@ -1,0 +1,58 @@
+[
+  {
+    "timestamp": "2026-12-31T08:50:43.236895+00:00",
+    "model": "huihui_ai/qwen3.5-abliterated:9b",
+    "prompt": "Explain what an API is in 5 clear sentences.",
+    "response": "An API, or Application Programming Interface, acts as a messenger that allows different software applications to talk to each other. Imagine it as a waiter in a restaurant who takes your order from the kitchen staff and delivers the food without you needing to know the complex recipes used. Technically, it defines specific rules and formats that enable one program to request data or functionality from another. For example, when a weather app displays your location's forecast, it is using an API to fetch that information from a larger data source. In essence, APIs simplify development by letting creators build new features without having to code every single underlying function themselves.",
+    "speed": {
+      "prompt_tokens": 24,
+      "output_tokens": 125,
+      "eval_seconds": 3.26,
+      "tokens_per_sec": 38.37,
+      "tokens_per_min": 2302.41
+    },
+    "gpu": {
+      "sample_count": 7,
+      "avg_load_pct": 84.3,
+      "mid_temp_c": 53,
+      "peak_temp_c": 54,
+      "samples": [
+        {
+          "timestamp": "2026-12-31T08:50:39.974394+00:00",
+          "load_pct": 17,
+          "temp_c": 44
+        },
+        {
+          "timestamp": "2026-12-31T08:50:40.483034+00:00",
+          "load_pct": 96,
+          "temp_c": 47
+        },
+        {
+          "timestamp": "2026-12-31T08:50:40.992415+00:00",
+          "load_pct": 96,
+          "temp_c": 52
+        },
+        {
+          "timestamp": "2026-12-31T08:50:41.513114+00:00",
+          "load_pct": 95,
+          "temp_c": 53
+        },
+        {
+          "timestamp": "2026-12-31T08:50:42.035171+00:00",
+          "load_pct": 95,
+          "temp_c": 53
+        },
+        {
+          "timestamp": "2026-12-31T08:50:42.554143+00:00",
+          "load_pct": 96,
+          "temp_c": 54
+        },
+        {
+          "timestamp": "2026-12-31T08:50:43.075970+00:00",
+          "load_pct": 95,
+          "temp_c": 54
+        }
+      ]
+    }
+  }
+]
